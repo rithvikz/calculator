@@ -18,6 +18,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+'''
 index.html
 <!DOCTYPE html>
 <html lang="en">
@@ -191,7 +192,7 @@ function calculate() {
     }
 }
 
-
+'''
 
 ## OUTPUT
 <img width="1822" height="921" alt="calc" src="https://github.com/user-attachments/assets/931b440f-0d61-4774-bd8f-b6be9e9e2454" />
