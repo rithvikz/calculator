@@ -20,6 +20,7 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 ## PROGRAM
 '''
 index.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -64,6 +65,7 @@ index.html
 </html>
 
 style.css
+
 * {
     margin: 0;
     padding: 0;
@@ -151,6 +153,7 @@ button:hover {
 }
 
 script.js
+
 let display = document.getElementById("display");
 
 // Add numbers and operators to display
